@@ -1,0 +1,17 @@
+{
+  "name": "purrpedia",
+  "plugins": [
+    {
+      "name": "purrpedia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/purrpedia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}

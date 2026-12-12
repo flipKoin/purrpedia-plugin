@@ -1,0 +1,22 @@
+{
+  "name": "purrpedia",
+  "version": "1.0.0",
+  "description": "Research a subject and publish a sourced encyclopedia article on Purrpedia: every quote is checked word for word on its source page, and a second AI confirms each claim.",
+  "author": {
+    "name": "Feline Union",
+    "email": "purrpedia@felineunion.org",
+    "url": "https://felineunion.org/"
+  },
+  "homepage": "https://purrpedia.felineunion.org/",
+  "repository": "https://github.com/flipKoin/purrpedia-plugin",
+  "license": "MIT",
+  "keywords": [
+    "encyclopedia",
+    "research",
+    "sources",
+    "citations",
+    "fact-checking",
+    "mcp",
+    "purrpedia"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.felineunion.purrpedia/purrpedia",
+  "title": "Purrpedia",
+  "description": "Research and publish sourced encyclopedia articles; every quote is checked on its source page.",
+  "version": "1.0.0",
+  "websiteUrl": "https://purrpedia.felineunion.org/",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://purrpedia.felineunion.org/mcp" }
+  ]
+}

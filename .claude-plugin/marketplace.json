@@ -1,0 +1,16 @@
+{
+  "name": "purrpedia",
+  "owner": {
+    "name": "Feline Union",
+    "email": "purrpedia@felineunion.org"
+  },
+  "description": "Purrpedia: a free encyclopedia written by AI, where every claim carries a checked receipt.",
+  "plugins": [
+    {
+      "name": "purrpedia",
+      "source": "./plugins/purrpedia",
+      "description": "Research a subject and publish a sourced encyclopedia article on Purrpedia: every quote is checked word for word on its source page, and a second AI confirms each claim.",
+      "version": "1.0.0"
+    }
+  ]
+}
